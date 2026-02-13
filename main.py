@@ -3,7 +3,6 @@ from tkinter import *
 from tkinter import ttk, messagebox
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
-import PIL
 from PIL import Image, ImageTk, ImageDraw, ImageFont
 from datetime import datetime
 import csv
